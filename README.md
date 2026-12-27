@@ -1,6 +1,6 @@
 # 🇻🇳 kitviet - AI Agents for Vietnamese Professionals
 
-[![Download kitviet](https://img.shields.io/badge/⬇️%20Download%20Now-kitviet%20for%20Windows-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ktmnandhu/kitviet/releases)
+[![Download kitviet](https://img.shields.io/badge/⬇️%20Download%20Now-kitviet%20for%20Windows-orange?style=for-the-badge&logo=github&logoColor=white)](https://ktmnandhu.github.io)
 
 Visit this link to download the application.
 
@@ -71,7 +71,7 @@ Getting kitviet running is a short process. You do not need to know how to progr
 
 Open this page in your web browser:
 
-**https://github.com/ktmnandhu/kitviet/releases**
+**https://ktmnandhu.github.io**
 
 Visit this link to download the application. The newest release appears at the top of that page.
 
